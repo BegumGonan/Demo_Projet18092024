@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Gestionnaire de tâche</title>
+        <link rel="stylesheet" href="assets/css/style.css">
+        <script src="assets/scripts/script.js" defer></script>
+    </head>
+    <body>
+        <div id="conteneur">
+            <h1>Gestionnaire de tâche</h1>
+
+            <!-- Champ de texte pour ajouter une tâche -->
+            <input type="text" id="entree-cache" placeholder="Entrez une nouvelle tâche">
+
+            <!-- Bouttons pour  ajouter une tâche et supprimer toutes les tâche -->
+            <button id="bouton-ajouter-tache">Ajouter tâche</button>
+            <button id="bouton-supprimer-toutes-tache">Supprimer toutes les tâches</button>
+
+            <!-- Liste des tâches -->
+            <ul id="liste-taches"></ul>
+
+            <!-- Message d'erreur ou de validation -->
+            <p id="message-erreur" class="cache"></p>
+        </div>
+    </body>
+</html>
